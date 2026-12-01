@@ -24,5 +24,5 @@ Aplikasi **Warehouse Management System (WMS)** berbasis **Laravel**, **MySQL**, 
 
 1. *Clone* repositori:
    ```bash
-   git clone [https://github.com/daudregenb/rh-wms.git](https://github.com/daudregenb/rh-wms.git)
+   git clone [https://github.com/daudregenbawole/rh-wms.git](https://github.com/daudregenbawole/rh-wms.git)
    cd rh-wms
